@@ -22,7 +22,7 @@ const dist = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const SUPABASE_URL = process.env.VITE_SUPABASE_URL;
 const ANON_KEY = process.env.VITE_SUPABASE_ANON_KEY;
 
-const SITE = 'https://www.tasteologist.app';
+const SITE = 'https://tasteologist.app';
 
 async function q(path) {
   const res = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, {
