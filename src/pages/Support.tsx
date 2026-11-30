@@ -224,7 +224,7 @@ export default function Support() {
       `}</style>
 
       <nav>
-        <a href="/" className="nav-logo">MyTinni</a>
+        <a href="/" className="nav-logo">Tasteologist</a>
         <a href="/" className="nav-back">← Back to home</a>
       </nav>
 
@@ -242,7 +242,7 @@ export default function Support() {
           <div>
             <h2>Get in Touch</h2>
             <p>
-              For any questions, issues, or feedback about MyTinni — whether you're a beta tester or just getting started — reach out directly. We aim to respond within 48 hours.
+              For any questions, issues, or feedback about Tasteologist — whether you're a beta tester or just getting started — reach out directly. We aim to respond within 48 hours.
             </p>
             <a href="mailto:team@mytinni.com" className="contact-link">team@mytinni.com</a>
           </div>
@@ -289,9 +289,9 @@ export default function Support() {
           </div>
 
           <div className="faq-item">
-            <p className="faq-q">Is MyTinni available on iOS?</p>
+            <p className="faq-q">Is Tasteologist available on iOS?</p>
             <p className="faq-a">
-              Currently MyTinni is available on Android. iOS is in progress and will be announced when available. Sign up on our homepage to be notified.
+              Yes — Tasteologist is available on both the App Store (iPhone) and Google Play. Download links are on our homepage.
             </p>
           </div>
         </div>
@@ -303,14 +303,14 @@ export default function Support() {
       </div>
 
       <footer>
-        <span className="footer-logo">MyTinni</span>
+        <span className="footer-logo">Tasteologist</span>
         <ul className="footer-links">
           <li><a href="/privacy">Privacy Policy</a></li>
           <li><a href="/delete-account">Delete Account</a></li>
           <li><a href="/support">Support</a></li>
           <li><a href="mailto:team@mytinni.com">Contact</a></li>
         </ul>
-        <p className="footer-copy">© {new Date().getFullYear()} MyTinni. All rights reserved. Nascent AGI Solutions.</p>
+        <p className="footer-copy">© {new Date().getFullYear()} Tasteologist. All rights reserved. Nascent AGI Solutions.</p>
       </footer>
     </>
   );

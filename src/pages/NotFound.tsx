@@ -44,7 +44,7 @@ export default function NotFound() {
         <h1>404</h1>
         <h2>Page Not Found</h2>
         <p>This page doesn't exist or has moved.</p>
-        <a href="/">Back to MyTinni</a>
+        <a href="/">Back to Tasteologist</a>
       </div>
     </>
   )

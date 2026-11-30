@@ -25,14 +25,14 @@ export default function AgeSuitability() {
       <main className="age-wrap">
         <h1>Age suitability &amp; responsible use</h1>
         <p className="lede">
-          MyTinni is a tool for exploring taste. It helps you understand your own palate, then find and
+          Tasteologist is a tool for exploring taste. It helps you understand your own palate, then find and
           build drinks that match it. This page explains what the app does, what it deliberately does
           not do, and how we handle age.
         </p>
 
-        <h2>What MyTinni is</h2>
+        <h2>What Tasteologist is</h2>
         <p>
-          MyTinni maps taste on five dimensions: sweet, sour, bitter, umami and spice. A short quiz builds
+          Tasteologist maps taste on five dimensions: sweet, sour, bitter, umami and spice. A short quiz builds
           your profile; the app then shows how closely any recipe fits it, what you can make from the
           ingredients you already have, and how to adjust a drink for someone else's palate.
         </p>
@@ -43,12 +43,12 @@ export default function AgeSuitability() {
           extended to food.
         </p>
         <p>
-          MyTinni was built for creatives: home cooks, bartenders, students of flavour, anyone who wants
+          Tasteologist was built for creatives: home cooks, bartenders, students of flavour, anyone who wants
           to understand why one combination works and another doesn't.
         </p>
 
         <h2>Who it is for</h2>
-        <p>MyTinni is available to users aged 15 and over.</p>
+        <p>Tasteologist is available to users aged 15 and over.</p>
         <ul>
           <li>
             All users get the full taste model, the non-alcoholic catalogue, homemade ingredients and
@@ -65,7 +65,7 @@ export default function AgeSuitability() {
           personal data than we need to run the app.
         </p>
 
-        <h2>What MyTinni does not do</h2>
+        <h2>What Tasteologist does not do</h2>
         <ul>
           <li>
             <strong>Does not sell alcohol.</strong> No shop, no basket, no delivery, no retailer links.
@@ -107,7 +107,7 @@ export default function AgeSuitability() {
           <a href="mailto:hello@mytinni.com">hello@mytinni.com</a>.
         </p>
 
-        <Link className="back" to="/">Back to MyTinni</Link>
+        <Link className="back" to="/">Back to Tasteologist</Link>
       </main>
     </>
   )
